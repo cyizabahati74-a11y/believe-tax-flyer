@@ -1,6 +1,9 @@
-BELIEVE TAX GROUP SOLUTION LLC — PRIVATE GITHUB PAGES PACKAGE
+BELIEVE TAX GROUP SOLUTION LLC — TAX SEASON FLYER
 
-This folder is prepared for the separate believe-tax-flyer marketing repository.
-Open index.html locally to review the responsive flyer and test its buttons.
-PDF downloads and contact QR codes are included in this package.
-No repository was created or published. Wait for explicit approval before deployment.
+This separate repository contains the approved responsive interactive flyer and companion PDF downloads for BELIEVE TAX GROUP SOLUTION LLC.
+
+Phone: 616-251-2494
+Email: believetaxgroup@gmail.com
+Address: 650 Preserve Circle Dr, Grand Rapids, MI 49548
+
+GitHub Pages is being configured. The live URL and a QR code for the online flyer will be added after deployment is verified.
